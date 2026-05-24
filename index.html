@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Lorenna 💙</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Canvas de estrelas (fundo fixo) -->
+<canvas id="starCanvas"></canvas>
+
+<!-- Partículas flutuantes -->
+<div class="particles" id="particles"></div>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-eyebrow">
+    <span class="eyebrow-dot"></span>
+    Cruzeiro Esporte Clube · Est. 1921
+  </div>
+
+  <p class="hero-pre">uma declaração para</p>
+  <h1 class="hero-name">Lorenna</h1>
+
+  <div class="crest-wrap">
+    <svg width="90" height="100" viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg" aria-label="Escudo do Cruzeiro">
+      <path d="M45 4 L82 20 L82 58 Q82 82 45 96 Q8 82 8 58 L8 20 Z" fill="#0d2b6e" stroke="#4a90d9" stroke-width="1.5"/>
+      <line x1="45" y1="4" x2="45" y2="96" stroke="#4a90d9" stroke-width="0.8" opacity="0.5"/>
+      <!-- Listras lado esquerdo -->
+      <rect x="14" y="28" width="24" height="3" rx="1" fill="#fff" opacity="0.85"/>
+      <rect x="14" y="36" width="18" height="3" rx="1" fill="#fff" opacity="0.85"/>
+      <rect x="14" y="44" width="24" height="3" rx="1" fill="#fff" opacity="0.85"/>
+      <rect x="14" y="52" width="14" height="3" rx="1" fill="#fff" opacity="0.85"/>
+      <rect x="14" y="60" width="20" height="3" rx="1" fill="#fff" opacity="0.85"/>
+      <!-- Cruz do Sul lado direito -->
+      <circle cx="63" cy="46" r="18" fill="none" stroke="#fff" stroke-width="1.2" opacity="0.7"/>
+      <circle cx="63" cy="34" r="2.2" fill="#fff" opacity="0.9"/>
+      <circle cx="72" cy="43" r="1.8" fill="#fff" opacity="0.8"/>
+      <circle cx="69" cy="53" r="2"   fill="#fff" opacity="0.9"/>
+      <circle cx="57" cy="53" r="1.6" fill="#fff" opacity="0.8"/>
+      <!-- Brilho topo -->
+      <ellipse cx="45" cy="18" rx="20" ry="6" fill="rgba(106,170,245,0.12)"/>
+    </svg>
+  </div>
+
+  <p class="hero-sub">
+    Do jeito que o azul abraça o céu da Pampulha,<br>
+    é assim que você cabe em mim.
+  </p>
+
+  <div class="scroll-hint">
+    <span>role para baixo</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ══ HINO DO CRUZEIRO ══ -->
+<section id="hino">
+  <div class="hino-player">
+    <p class="hino-label">🎵 Toque agora</p>
+    <h2 class="hino-title">Hino do Cruzeiro</h2>
+    <p class="hino-subtitle">Cruzeiro, gigante azul do Brasil</p>
+
+    <!-- Visualizador de barras animadas -->
+    <div class="hino-visualizer">
+      <div class="hino-bar" style="height:8px;"></div>
+      <div class="hino-bar" style="height:18px;"></div>
+      <div class="hino-bar" style="height:12px;"></div>
+      <div class="hino-bar" style="height:24px;"></div>
+      <div class="hino-bar" style="height:10px;"></div>
+      <div class="hino-bar" style="height:30px;"></div>
+      <div class="hino-bar" style="height:16px;"></div>
+      <div class="hino-bar" style="height:22px;"></div>
+      <div class="hino-bar" style="height:14px;"></div>
+      <div class="hino-bar" style="height:28px;"></div>
+      <div class="hino-bar" style="height:8px;"></div>
+      <div class="hino-bar" style="height:18px;"></div>
+    </div>
+
+    <!-- Player do YouTube direto — clique no play dentro do player -->
+    <div style="margin: 20px 0; border-radius: 14px; overflow: hidden;">
+      <iframe
+        width="100%"
+        height="160"
+        src="https://www.youtube.com/embed/aeJzEJ8pcXg?rel=0&modestbranding=1"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        style="display:block; border-radius:14px;">
+      </iframe>
+    </div>
+
+    <p class="hino-notice">
+      Clique no ▶ dentro do player acima para tocar o hino 💙
+    </p>
+  </div>
+</section>
+
+<!-- ══ FOTO ══ -->
+<section id="foto">
+  <span class="section-label">📸 Nossa foto</span>
+
+  <div class="photo-frame">
+    <!--
+      ════════════════════════════════════════════════
+      COMO ADICIONAR SUA FOTO:
+
+      Opção 1 — URL da internet:
+        <img src="https://link-da-sua-foto.jpg"
+             style="width:100%;height:100%;object-fit:cover;display:block;" alt="Nós dois">
+
+      Opção 2 — arquivo local (mesma pasta):
+        <img src="foto.jpg"
+             style="width:100%;height:100%;object-fit:cover;display:block;" alt="Nós dois">
+
+      Apague o bloco .photo-placeholder inteiro e cole o <img> no lugar.
+      ════════════════════════════════════════════════
+    -->
+    <div class="photo-placeholder">
+      <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="10" width="44" height="34" rx="6" stroke="#6aaaf5" stroke-width="1.5"/>
+        <circle cx="26" cy="27" r="9" stroke="#6aaaf5" stroke-width="1.5"/>
+        <circle cx="26" cy="27" r="4" fill="#6aaaf5" opacity="0.5"/>
+        <path d="M18 10 L22 4 L30 4 L34 10" stroke="#6aaaf5" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+      </svg>
+      <img src="./nozes.jpg"
+           style="width:100%;height:100%;object-fit:cover;display:block;" alt="Nós dois">
+    </div>
+  </div>
+
+  <p class="photo-caption">eu e você — do jeito que mais gosto</p>
+</section>
+
+<!-- ══ MENSAGEM ══ -->
+<section id="mensagem">
+  <div class="message-block">
+    <span class="quote-mark">"</span>
+
+    <p class="message-generated">
+      Lorenna, tem coisas na vida que a gente não escolhe, a gente
+      <em>simplesmente sente</em>. Foi assim que aconteceu comigo.<br><br>
+      Você chegou de mansinho, como a torcida antes do apito final,
+      e ficou. Ficou no sorriso, ficou nos planos, ficou naquela
+      sensação boa de saber que você existe.<br><br>
+      O Cruzeiro é azul. O céu é azul. E você é a cor que ficou
+      faltando pra tudo na minha vida fazer sentido. <em>Eu amo muito você, igual Lucas Silva ama o Cruzeiro.</em>
+    </p>
+
+    <div class="message-divider">
+      <div class="divider-crest">
+        <svg width="24" height="26" viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg">
+          <path d="M45 4 L82 20 L82 58 Q82 82 45 96 Q8 82 8 58 L8 20 Z" fill="#1040a0" stroke="#4a90d9" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="personal-message-wrap">
+      <p class="personal-label">Carta aberta para você, Lorenna</p>
+      <textarea id="personalMsg" rows="4"
+        placeholder="Eu te amo, você ilumina minha vida Lolo 💙"></textarea>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ══ -->
+<section id="stats">
+  <h2 class="stats-title">Alguns números importantes</h2>
+  <p class="stats-subtitle">porque amor tem estatística sim</p>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon-wrap">🏆</div>
+      <span class="stat-value">∞</span>
+      <span class="stat-desc">razões pra gostar<br>de você</span>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon-wrap">💙</div>
+      <span class="stat-value">1</span>
+      <span class="stat-desc">pessoa que<br>me faz isso</span>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon-wrap">⭐</div>
+      <span class="stat-value">100%</span>
+      <span class="stat-desc">verdadeiro e<br>sem reservas</span>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon-wrap">🌙</div>
+      <span class="stat-value">24h</span>
+      <span class="stat-desc">por dia pensando<br>em você</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TIMELINE ══ -->
+<section id="timeline">
+  <h2 class="timeline-title">Nossa história</h2>
+
+  <div class="timeline-wrap">
+    <div class="timeline-line"></div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date">O começo</p>
+        <p class="timeline-event">Quando te conheci</p>
+        <p class="timeline-detail">Aquele momento em que tudo ficou diferente — e melhor.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date">Os sorrisos</p>
+        <p class="timeline-event">Cada vez que ria com você</p>
+        <p class="timeline-detail">Tem sorriso que não precisa de motivo. Com você, nunca precisa.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date">O azul</p>
+        <p class="timeline-event">Cruzeiro, você e eu</p>
+        <p class="timeline-detail">Torcer junto é bom. Mas estar com você é melhor ainda.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <p class="timeline-date">Hoje</p>
+        <p class="timeline-event">Esta declaração</p>
+        <p class="timeline-detail">Porque algumas coisas precisam ser ditas, não só sentidas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ENCERRAMENTO ══ -->
+<section id="ending">
+  <div class="ending-sigil">
+    <svg width="70" height="78" viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg" aria-label="Escudo do Cruzeiro">
+      <path d="M45 4 L82 20 L82 58 Q82 82 45 96 Q8 82 8 58 L8 20 Z" fill="#0d2b6e" stroke="#4a90d9" stroke-width="1.5"/>
+      <line x1="45" y1="4" x2="45" y2="96" stroke="#4a90d9" stroke-width="0.8" opacity="0.4"/>
+      <rect x="13" y="28" width="24" height="3" rx="1" fill="#fff" opacity="0.7"/>
+      <rect x="13" y="36" width="18" height="3" rx="1" fill="#fff" opacity="0.7"/>
+      <rect x="13" y="44" width="24" height="3" rx="1" fill="#fff" opacity="0.7"/>
+      <rect x="13" y="52" width="14" height="3" rx="1" fill="#fff" opacity="0.7"/>
+      <circle cx="63" cy="46" r="16" fill="none" stroke="#fff" stroke-width="1" opacity="0.6"/>
+      <circle cx="63" cy="38" r="2"   fill="#fff" opacity="0.8"/>
+      <circle cx="70" cy="44" r="1.5" fill="#fff" opacity="0.7"/>
+      <circle cx="67" cy="52" r="1.8" fill="#fff" opacity="0.8"/>
+      <circle cx="57" cy="52" r="1.5" fill="#fff" opacity="0.7"/>
+    </svg>
+  </div>
+
+  <h2 class="ending-title">
+    Lorenna, você<br>é especial demais.
+  </h2>
+  <p class="ending-sub">e essa é só a mais pura verdade.</p>
+
+  <div class="hearts-row">
+    <span>💙</span>
+    <span>🤍</span>
+    <span>💙</span>
+  </div>
+
+  <p class="footer-stamp">feito com amor, Pedro do Monte</p>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
